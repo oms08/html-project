@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackathon Demo – Pure HTML Only</title>
+  <meta name="description" content="A simple HTML-only showcase page with common elements for a hackathon.">
+</head>
+<body>
+
+  <header>
+    <h1>Hackathon Demo: HTML-Only Webpage</h1>
+    <p>Showcasing headings, lists, links, media, tables, and forms—without CSS.</p>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features List</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#table">Sample Table</a></li>
+        <li><a href="#form">Registration Form</a></li>
+        <li><a href="#extras">Extras</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <hr>
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About This Page</h2>
+      <p>
+        This is a <strong>pure HTML</strong> page created for a hackathon. It uses semantic tags like
+        <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>,
+        <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code>.
+      </p>
+      <p>
+        You will also see inline elements such as <em>emphasis</em>, <strong>strong</strong>, <mark>mark</mark>,
+        H<sub>2</sub>O, E = mc<sup>2</sup>, <abbr title="HyperText Markup Language">HTML</abbr>, and <time datetime="2025-09-16">today</time>.
+      </p>
+      <blockquote cite="https://example.com/quote">
+        “Good markup communicates structure and meaning, even without styles.”
+      </blockquote>
+    </section>
+
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Features List</h2>
+
+      <article>
+        <h3>Unordered List</h3>
+        <ul>
+          <li>Semantic sections</li>
+          <li>Accessible forms</li>
+          <li>Tables with headers and captions</li>
+          <li>Embeds: image, audio, video</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Ordered List</h3>
+        <ol>
+          <li>Open this file</li>
+          <li>Explore each section</li>
+          <li>Submit the demo form</li>
+          <li>Use internal navigation</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>Definition List</h3>
+        <dl>
+          <dt>Semantic HTML</dt>
+          <dd>Tags that describe meaning and structure, improving accessibility.</dd>
+          <dt>Form Controls</dt>
+          <dd>Built-in inputs like email, date, range, and validation.</dd>
+        </dl>
+      </article>
+
+      <aside>
+        <p><strong>Tip:</strong> Use the nav links above to jump between sections.</p>
+      </aside>
+    </section>
+
+    <section id="media" aria-labelledby="media-title">
+      <h2 id="media-title">Media</h2>
+
+      <figure>
+        <svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180" role="img" aria-label="AI-generated abstract hackathon illustration">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6a11cb"/>
+              <stop offset="100%" stop-color="#2575fc"/>
+            </linearGradient>
+          </defs>
+          <rect width="320" height="180" fill="url(#g)"/>
+          <g fill="none" stroke="#ffffff" opacity="0.5">
+            <path d="M20 140 Q 80 60 160 120 T 300 80" stroke-width="3"/>
+            <circle cx="280" cy="40" r="10"/>
+            <circle cx="260" cy="60" r="6"/>
+          </g>
+          <rect x="18" y="108" width="284" height="44" rx="10" fill="#ffffff" opacity="0.15"/>
+          <text x="20" y="60" font-family="Verdana, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#ffffff">HTML HACKATHON</text>
+          <text x="20" y="90" font-family="Verdana, DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e0e0e0">AI-generated SVG artwork</text>
+          <text x="30" y="135" font-family="monospace" font-size="14" fill="#ffffff">&lt;code/&gt; &lt;forms/&gt; &lt;tables/&gt;</text>
+        </svg>
+        <figcaption>AI-generated inline SVG image (no external files, pure HTML).</figcaption>
+      </figure>
+
+      <figure>
+        <audio controls>
+          <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg">
+          <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>An audio sample with fallback text.</figcaption>
+      </figure>
+
+      <figure>
+        <video controls width="320" height="180">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>A small sample video with native controls.</figcaption>
+      </figure>
+    </section>
+
+    <section id="table" aria-labelledby="table-title">
+      <h2 id="table-title">Sample Table</h2>
+      <table border="1">
+        <caption>Hackathon Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Session</th>
+            <th scope="col">Speaker</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><time datetime="2025-09-16T09:00">09:00</time></td>
+            <td>Opening Remarks</td>
+            <td>Alex Kim</td>
+          </tr>
+          <tr>
+            <td><time datetime="2025-09-16T10:00">10:00</time></td>
+            <td>HTML Deep Dive</td>
+            <td>Priya Singh</td>
+          </tr>
+          <tr>
+            <td><time datetime="2025-09-16T11:00">11:00</time></td>
+            <td>Form Best Practices</td>
+            <td>Diego Ruiz</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">Lunch Break at 12:00</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <section id="form" aria-labelledby="form-title">
+      <h2 id="form-title">Registration Form</h2>
+      <form action="#" method="get" autocomplete="on">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <p>
+            <label for="name">Full Name:</label>
+            <input id="name" name="name" type="text" placeholder="Your full name" required>
+          </p>
+          <p>
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </p>
+          <p>
+            <label for="phone">Phone:</label>
+            <input id="phone" name="phone" type="tel" placeholder="+1 555 123 4567" pattern="[\d\s\+\-]+" >
+          </p>
+          <p>
+            <label for="dob">Date of Birth:</label>
+            <input id="dob" name="dob" type="date">
+          </p>
+          <p>
+            <label for="role">Role:</label>
+            <select id="role" name="role" required>
+              <option value="">Select a role</option>
+              <option>Student</option>
+              <option>Professional</option>
+              <option>Hobbyist</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+          <p>
+            <label for="track">Track (with suggestions):</label>
+            <input list="tracks" id="track" name="track" placeholder="Choose or type">
+            <datalist id="tracks">
+              <option value="Frontend">
+              <option value="Backend">
+              <option value="Fullstack">
+              <option value="Data">
+            </datalist>
+          </p>
+          <p>
+            Attendance:
+            <label><input type="radio" name="attendance" value="in-person" required> In-person</label>
+            <label><input type="radio" name="attendance" value="virtual"> Virtual</label>
+          </p>
+          <p>
+            Workshops:
+            <label><input type="checkbox" name="workshop_html" value="html"> HTML</label>
+            <label><input type="checkbox" name="workshop_forms" value="forms"> Forms</label>
+            <label><input type="checkbox" name="workshop_tables" value="tables"> Tables</label>
+          </p>
+          <p>
+            Experience (0–10): <input type="range" name="experience" min="0" max="10" value="5">
+          </p>
+          <p>
+            T-Shirt Size:
+            <select name="shirt" required>
+              <option value="">Select size</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+              <option>XL</option>
+            </select>
+          </p>
+          <p>
+            Upload Resume:
+            <input type="file" name="resume" accept=".pdf,.doc,.docx">
+          </p>
+          <p>
+            Bio:
+            <textarea name="bio" rows="4" cols="40" placeholder="Tell us about yourself"></textarea>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Status</legend>
+          <p>
+            <label for="progress">Registration Progress:</label>
+            <progress id="progress" value="70" max="100">70%</progress>
+          </p>
+          <p>
+            <label for="confidence">Confidence Level:</label>
+            <meter id="confidence" min="0" max="1" value="0.6" low="0.3" high="0.8" optimum="0.9">60%</meter>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+
+    <section id="extras" aria-labelledby="extras-title">
+      <h2 id="extras-title">Extras</h2>
+
+      <details>
+        <summary>Click to reveal extra information</summary>
+        <p>This content is shown using the native details/summary elements.</p>
+      </details>
+
+      <p>
+        Download a sample text file:
+        <a href="data:text/plain;charset=utf-8,Hello%20Hackathon!" download="sample.txt">download sample.txt</a>
+      </p>
+
+      <pre><code>
+// Example code block (no syntax highlighting without CSS)
+function hello() {
+  console.log("Hello, Hackathon!");
+}
+      </code></pre>
+
+      <p>
+        External link (opens in new tab):
+        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <hr>
+    <address>
+      Contact: <a href="mailto:hackathon@example.com">hackathon@example.com</a><br>
+      123 Web Lane, Markup City
+    </address>
+    <p>&copy; <time datetime="2025">2025</time> HTML Demo</p>
+  </footer>
+
+</body>
+</html>
